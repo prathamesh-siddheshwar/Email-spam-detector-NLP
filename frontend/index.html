@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Spam Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Email Spam Detector</h1>
+
+        <p class="subtitle">
+            AI/NLP powered spam message classification system
+        </p>
+
+        <textarea
+            id="message"
+            placeholder="Enter your message here..."
+        ></textarea>
+
+        <button onclick="predictSpam()">
+            Predict Message
+        </button>
+
+        <h2 id="result"></h2>
+
+        <div class="samples">
+
+            <h3>Sample Spam Messages</h3>
+
+            <div class="sample-box">
+                <p onclick="loadSample(this)">
+                    Congratulations! You have won a FREE iPhone. Claim now!
+                </p>
+
+                <p onclick="loadSample(this)">
+                    URGENT! Your account has been selected for a $5000 reward.
+                </p>
+            </div>
+
+            <h3>Sample Normal Messages</h3>
+
+            <div class="sample-box">
+                <p onclick="loadSample(this)">
+                    Hey, are we meeting tomorrow for the project discussion?
+                </p>
+
+                <p onclick="loadSample(this)">
+                    Please send me the notes after class.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
